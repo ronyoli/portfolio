@@ -251,7 +251,7 @@ export default function Home() {
                     <span>{project.status}</span>
                   </div>
                   <h3>
-                    <span>0{index + 1} //</span> {project.title}
+                    <span>0{index + 1} {"//"}</span> {project.title}
                   </h3>
                   <p>{project.description}</p>
                   <ul className="project-meta" aria-label={`Tecnologias do ${project.title}`}>
