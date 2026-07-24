@@ -1,38 +1,31 @@
 const projects = [
   {
     code: "CASO 01-A",
-    title: "SENTINEL",
-    category: "MONITORAMENTO",
+    title: "RD CART API",
+    category: "API REST",
     description:
-      "Painel operacional que transforma sinais críticos em decisões rápidas, com arquitetura resiliente e leitura em tempo real.",
-    stack: ["REACT", "NODE.JS", "POSTGRES", "REAL-TIME"],
-    status: "CONCLUÍDO",
+      "API de carrinho de compras com controle de itens, quantidades e carrinhos abandonados, desenvolvida como desafio técnico da RD Station.",
+    stack: ["RUBY", "RAILS", "POSTGRES", "REDIS", "SIDEKIQ", "RSPEC"],
+    status: "PÚBLICO",
+    url: "https://github.com/ronyoli/rd_cart_api",
   },
   {
-    code: "CASO 02-C",
-    title: "VAULT",
-    category: "SEGURANÇA",
+    code: "ARQUIVO 02-P",
+    title: "RONYOLI",
+    category: "PERFIL TÉCNICO",
     description:
-      "Sistema de acesso e auditoria criado para proteger dados sensíveis sem tornar a experiência do usuário hostil.",
-    stack: ["TYPESCRIPT", "API REST", "JWT", "DOCKER"],
-    status: "EM CAMPO",
-  },
-  {
-    code: "CASO 03-F",
-    title: "NIGHTSHIFT",
-    category: "AUTOMAÇÃO",
-    description:
-      "Fluxo de automação para operações repetitivas, com rastreabilidade, alertas e uma interface feita para equipes reais.",
-    stack: ["NEXT.JS", "PYTHON", "WEBHOOKS", "CLOUD"],
-    status: "PROTÓTIPO",
+      "Repositório de apresentação de Ronaldo de Oliveira, com idiomas, tecnologias e a identidade profissional usada no GitHub.",
+    stack: ["JAVASCRIPT", "ANGULAR", ".NET", "REST", "DOCKER"],
+    status: "PÚBLICO",
+    url: "https://github.com/ronyoli/Ronyoli",
   },
 ];
 
 const arsenal = [
-  { number: "01", label: "FRONT-END", items: "React · Next.js · TypeScript" },
-  { number: "02", label: "BACK-END", items: "Node.js · APIs REST · .NET" },
-  { number: "03", label: "DADOS", items: "PostgreSQL · SQL · Cache" },
-  { number: "04", label: "OPERAÇÕES", items: "Docker · Git · Cloud" },
+  { number: "01", label: "FRONT-END", items: "JavaScript · Angular" },
+  { number: "02", label: "BACK-END", items: "Ruby on Rails · .NET · APIs REST" },
+  { number: "03", label: "DADOS", items: "PostgreSQL · Redis" },
+  { number: "04", label: "OPERAÇÕES", items: "Docker · Sidekiq · RSpec · Git" },
 ];
 
 const fieldLog = [
@@ -127,28 +120,36 @@ export default function Home() {
               <span className="thread thread-three" aria-hidden="true" />
 
               <article className="project-paper featured-paper">
-                <p className="project-code">Registro ativo / 006</p>
+                <p className="project-code">Registro ativo / 001</p>
                 <h2>
-                  PROJETO //<span>SENTINEL</span>
+                  RD CART //<span>API</span>
                 </h2>
                 <p className="project-description">
-                  Plataforma de monitoramento que transforma sinais críticos em decisões
-                  rápidas, com arquitetura resiliente e uma interface de alto contraste.
+                  API RESTful de e-commerce com PostgreSQL, Redis e Sidekiq para controlar
+                  itens e automatizar o tratamento de carrinhos abandonados.
                 </p>
                 <ul className="project-meta" aria-label="Tecnologias do projeto">
-                  <li>REACT</li>
-                  <li>NODE.JS</li>
+                  <li>RUBY</li>
+                  <li>RAILS</li>
                   <li>POSTGRES</li>
-                  <li>REAL-TIME</li>
+                  <li>REDIS</li>
                 </ul>
+                <a
+                  className="paper-link"
+                  href="https://github.com/ronyoli/rd_cart_api"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  VER CÓDIGO NO GITHUB <span aria-hidden="true">↗</span>
+                </a>
               </article>
 
               <div className="field-note">
                 <p>
-                  Protocolos claros. Sistemas observáveis. Nenhuma decisão visual sem
-                  função.
+                  Quatro endpoints, testes com RSpec e processamento em segundo plano para
+                  manter o carrinho saudável.
                 </p>
-                <strong>DISPONÍVEL PARA NOVOS CASOS →</strong>
+                <strong>REPOSITÓRIO PÚBLICO // ACESSO LIBERADO →</strong>
               </div>
             </aside>
           </div>
@@ -159,16 +160,16 @@ export default function Home() {
               <strong>Operação em andamento.</strong>
             </div>
             <div className="metric">
-              <small>Casos em exibição</small>
-              <strong>03 PROJETOS</strong>
+              <small>Arquivos públicos</small>
+              <strong>02 REPOSITÓRIOS</strong>
             </div>
             <div className="metric red-metric">
               <small>Status operacional</small>
               <strong>DISPONÍVEL</strong>
             </div>
             <div className="metric">
-              <small>Especialidade</small>
-              <strong>FULL-STACK</strong>
+              <small>Projeto em destaque</small>
+              <strong>BACK-END</strong>
             </div>
           </div>
 
@@ -189,7 +190,7 @@ export default function Home() {
                 </div>
                 <div className="identity-data">
                   <span>NOME DE CAMPO</span>
-                  <strong>R. OLIVEIRA</strong>
+                  <strong>RONALDO DE OLIVEIRA</strong>
                   <span>FUNÇÃO</span>
                   <strong>DESENVOLVEDOR FULL-STACK</strong>
                   <span>STATUS</span>
@@ -200,13 +201,13 @@ export default function Home() {
 
               <div className="profile-copy">
                 <p className="lead-copy">
-                  Eu transformo problemas nebulosos em produtos digitais claros,
-                  confiáveis e preparados para crescer.
+                  Sou Ronaldo de Oliveira, desenvolvedor de software focado em aplicações
+                  organizadas, APIs confiáveis e código preparado para evoluir.
                 </p>
                 <p>
-                  Trabalho entre interface, regra de negócio e infraestrutura. Meu foco é
-                  construir experiências que continuem compreensíveis quando o projeto fica
-                  complexo — para quem usa e para quem mantém.
+                  Minha experiência pública reúne Angular, .NET, APIs REST e Docker. No RD
+                  Cart API, aprofundei Ruby on Rails, PostgreSQL, Redis, Sidekiq e testes com
+                  RSpec em uma aplicação completa de e-commerce.
                 </p>
 
                 <div className="principles" aria-label="Princípios de trabalho">
@@ -237,8 +238,7 @@ export default function Home() {
                 <h2>CASOS SOB INVESTIGAÇÃO.</h2>
               </div>
               <p>
-                Três exemplos demonstrativos. Os seus repositórios entram aqui quando o
-                arquivo do GitHub for conectado.
+                Repositórios públicos encontrados no GitHub pessoal de Ronaldo de Oliveira.
               </p>
             </header>
 
@@ -259,8 +259,8 @@ export default function Home() {
                       <li key={technology}>{technology}</li>
                     ))}
                   </ul>
-                  <a href="#contato">
-                    ABRIR REGISTRO <span aria-hidden="true">↗</span>
+                  <a href={project.url} target="_blank" rel="noreferrer">
+                    ABRIR NO GITHUB <span aria-hidden="true">↗</span>
                   </a>
                 </article>
               ))}
@@ -331,8 +331,8 @@ export default function Home() {
               <span className="eyebrow">ÚLTIMO DOCUMENTO // CONTATO</span>
               <h2>VAMOS ABRIR UM NOVO CASO?</h2>
               <p>
-                O portfólio já está pronto para receber seus dados reais. Envie seu GitHub,
-                e-mail e LinkedIn para ativar os canais e substituir os projetos de demonstração.
+                O GitHub pessoal já está conectado ao arquivo. E-mail e LinkedIn podem ser
+                ativados assim que os endereços forem informados.
               </p>
             </div>
 
@@ -340,7 +340,9 @@ export default function Home() {
               <div>
                 <span>01</span>
                 <strong>GITHUB</strong>
-                <em>PENDENTE</em>
+                <a href="https://github.com/ronyoli" target="_blank" rel="noreferrer">
+                  ABRIR ↗
+                </a>
               </div>
               <div>
                 <span>02</span>
@@ -359,7 +361,7 @@ export default function Home() {
           </section>
 
           <footer className="final-footer">
-            <span>R. OLIVEIRA // ARQUIVO DE SISTEMAS</span>
+            <span>RONALDO DE OLIVEIRA // ARQUIVO DE SISTEMAS</span>
             <span>DOCUMENTO CONFIDENCIAL // CÓPIA 001</span>
             <span>2026</span>
           </footer>

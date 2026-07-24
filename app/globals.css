@@ -416,7 +416,7 @@ h1 .cut::after {
 }
 
 .evidence-zone::before {
-  content: "EVIDÊNCIA 06-B";
+  content: "EVIDÊNCIA 01-A";
   position: absolute;
   top: 14px;
   right: 26px;
@@ -510,7 +510,7 @@ h1 .cut::after {
 }
 
 .project-paper::after {
-  content: "06-B";
+  content: "01-A";
   position: absolute;
   top: 14px;
   right: 17px;
@@ -572,6 +572,23 @@ h1 .cut::after {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.08em;
+}
+
+.paper-link {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid var(--ink);
+  color: var(--red-dark);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+}
+
+.paper-link:hover {
+  color: var(--red);
 }
 
 .field-note {
@@ -882,7 +899,7 @@ h1 .cut::after {
 
 .case-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
   gap: 24px;
 }
 
@@ -1173,6 +1190,19 @@ h1 .cut::after {
 .contact-dossier em {
   font-size: 9px;
   letter-spacing: 0.1em;
+}
+
+.contact-dossier > div a {
+  color: var(--green-dark);
+  font-size: 9px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+}
+
+.contact-dossier > div a:hover {
+  color: var(--red);
 }
 
 .contact-dossier em {
