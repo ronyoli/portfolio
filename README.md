@@ -7,7 +7,7 @@ terminal tático inspirada no clima de survival horror dos anos 1990.
 
 ## Demonstração
 
-**[Acessar o portfólio publicado](https://arquivo-sistemas-ro.ronaldo1934t.chatgpt.site)**
+**[Acessar o portfólio publicado](https://ronyoli.github.io)**
 
 ![Prévia do Arquivo de Sistemas](public/og.png)
 
