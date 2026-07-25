@@ -184,10 +184,19 @@ export default function Home() {
 
             <div className="profile-grid">
               <div className="identity-card" aria-label="Identificação de R. Oliveira">
-                <div className="portrait-placeholder" aria-hidden="true">
-                  <span>RO</span>
-                  <i />
-                </div>
+                <figure className="operative-portrait">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src="/agent-ro-dossier.png"
+                    alt="Mascote anime de Ronaldo Oliveira como agente tático em um dossiê investigativo"
+                    width="1254"
+                    height="1254"
+                  />
+                  <figcaption>
+                    <span>EVIDÊNCIA VISUAL 05-A</span>
+                    <strong>AGENTE RO // ATIVO</strong>
+                  </figcaption>
+                </figure>
                 <div className="identity-data">
                   <span>NOME DE CAMPO</span>
                   <strong>RONALDO DE OLIVEIRA</strong>
@@ -331,12 +340,12 @@ export default function Home() {
               <span className="eyebrow">ÚLTIMO DOCUMENTO // CONTATO</span>
               <h2>VAMOS ABRIR UM NOVO CASO?</h2>
               <p>
-                O GitHub pessoal já está conectado ao arquivo. E-mail e LinkedIn podem ser
-                ativados assim que os endereços forem informados.
+                GitHub, LinkedIn e e-mail estão liberados para novos projetos, oportunidades
+                e missões que mereçam sair do papel.
               </p>
             </div>
 
-            <div className="contact-dossier" aria-label="Canais a conectar">
+            <div className="contact-dossier" aria-label="Canais de contato">
               <div>
                 <span>01</span>
                 <strong>GITHUB</strong>
@@ -347,12 +356,20 @@ export default function Home() {
               <div>
                 <span>02</span>
                 <strong>E-MAIL</strong>
-                <em>PENDENTE</em>
+                <a href="mailto:ronaldo79d@gmail.com" aria-label="Enviar e-mail para Ronaldo">
+                  ENVIAR ↗
+                </a>
               </div>
               <div>
                 <span>03</span>
                 <strong>LINKEDIN</strong>
-                <em>PENDENTE</em>
+                <a
+                  href="https://www.linkedin.com/in/ronaldo-santana-08165a218/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  CONECTAR ↗
+                </a>
               </div>
               <a href="#inicio">
                 RETORNAR AO INDEX <span aria-hidden="true">↑</span>

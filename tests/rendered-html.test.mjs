@@ -47,5 +47,8 @@ test("publishes navigable projects and contact links", async () => {
   assert.match(html, /https:\/\/github\.com\/ronyoli\/rd_cart_api/);
   assert.match(html, /https:\/\/github\.com\/ronyoli\/Ronyoli/);
   assert.match(html, /https:\/\/github\.com\/ronyoli/);
+  assert.match(html, /\/agent-ro-dossier\.png/);
+  assert.match(html, /mailto:ronaldo79d@gmail\.com/);
+  assert.match(html, /https:\/\/www\.linkedin\.com\/in\/ronaldo-santana-08165a218\//);
   assert.doesNotMatch(html, /codex-preview/i);
 });
