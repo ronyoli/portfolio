@@ -340,8 +340,8 @@ export default function Home() {
               <span className="eyebrow">ÚLTIMO DOCUMENTO // CONTATO</span>
               <h2>VAMOS ABRIR UM NOVO CASO?</h2>
               <p>
-                GitHub, LinkedIn e e-mail estão liberados para novos projetos, oportunidades
-                e missões que mereçam sair do papel.
+                Tem um projeto em mente ou uma oportunidade para conversar? Escolha um dos
+                canais ao lado e vamos abrir esse novo caso.
               </p>
             </div>
 
