@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 import test from "node:test";
 
 async function render() {
@@ -51,4 +52,11 @@ test("publishes navigable projects and contact links", async () => {
   assert.match(html, /mailto:ronaldo79d@gmail\.com/);
   assert.match(html, /https:\/\/www\.linkedin\.com\/in\/ronaldo-santana-08165a218\//);
   assert.doesNotMatch(html, /codex-preview/i);
+});
+
+test("keeps manual scrolling in control after anchor navigation", async () => {
+  const stylesheet = await readFile(new URL("../app/globals.css", import.meta.url), "utf8");
+
+  assert.match(stylesheet, /html\s*\{[^}]*scroll-behavior:\s*auto;/s);
+  assert.doesNotMatch(stylesheet, /html\s*\{[^}]*scroll-behavior:\s*smooth;/s);
 });
